@@ -1,0 +1,3275 @@
+{
+  "ai_trends": [
+    {
+      "id": "hyper-personalization",
+      "title": "Real-Time Hyper-Personalization",
+      "adoption": "96% of online retailers use AI in some capacity",
+      "impact": "10% - 30% of e-commerce revenue driven by AI recommendations; up to +40% lift",
+      "summary": "Brands are moving from broad demographic segments to individualized real-time intent streaming using first-party behavioral signals, dwell time, and dynamic page layouts.",
+      "tag": "Personalization",
+      "growth_score": 94
+    },
+    {
+      "id": "predictive-analytics",
+      "title": "Predictive Demand, Churn & Dynamic Pricing",
+      "adoption": "Core margin driver across modern digital storefronts",
+      "impact": "Reduces stockouts & overproduction while protecting profit margins",
+      "summary": "ML models forecast SKU-level seasonal demand, score individual churn risk from RFM velocity drops, and dynamically adjust promotions before high-value customers disengage.",
+      "tag": "Predictive ML",
+      "growth_score": 91
+    },
+    {
+      "id": "agentic-commerce",
+      "title": "Agentic Commerce & AI Shopping Assistants",
+      "adoption": "12.3% conversion rate with AI chat assistants vs 3.1% unassisted",
+      "impact": "+31% higher conversion premium over legacy search channels",
+      "summary": "Conversational AI agents curate, compare, and execute complex multi-constraint product discovery directly in dialogue rather than keyword-only search bars.",
+      "tag": "Agentic AI",
+      "growth_score": 89
+    },
+    {
+      "id": "multimodal-discovery",
+      "title": "Multimodal Visual & Semantic Product Search",
+      "adoption": "Rapidly replacing rigid keyword taxonomy matching",
+      "impact": "Boosts product discovery & reduces zero-result search exits",
+      "summary": "Computer vision and embedding-based vector search map aesthetic prompts and uploaded photos directly to catalog SKUs, paired with GenAI-enriched product metadata.",
+      "tag": "Multimodal AI",
+      "growth_score": 86
+    }
+  ],
+  "overview": {
+    "period": "yearly",
+    "total_sales_count": 1948,
+    "kpis": {
+      "net_revenue": {
+        "value": 859389.92,
+        "delta_pct": 131.0
+      },
+      "add_to_cart": {
+        "value": 555146.31,
+        "delta_pct": 137.8
+      },
+      "product_sold": {
+        "value": 2787,
+        "delta_pct": 135.9
+      },
+      "product_purchase": {
+        "value": 1948,
+        "delta_pct": 132.3
+      }
+    },
+    "top_countries": [
+      {
+        "country": "India",
+        "sales": 548,
+        "revenue": 235704.22,
+        "pct": 100.0,
+        "color": "#0EA861"
+      },
+      {
+        "country": "Switzerland",
+        "sales": 365,
+        "revenue": 165575.1,
+        "pct": 66.6,
+        "color": "#F59E0B"
+      },
+      {
+        "country": "United States",
+        "sales": 364,
+        "revenue": 158007.73,
+        "pct": 66.4,
+        "color": "#3B82F6"
+      },
+      {
+        "country": "Australia",
+        "sales": 266,
+        "revenue": 118066.54,
+        "pct": 48.5,
+        "color": "#8B5CF6"
+      },
+      {
+        "country": "United Kingdom",
+        "sales": 221,
+        "revenue": 97155.82,
+        "pct": 40.3,
+        "color": "#EC4899"
+      },
+      {
+        "country": "Germany",
+        "sales": 184,
+        "revenue": 84880.51,
+        "pct": 33.6,
+        "color": "#14B8A6"
+      }
+    ],
+    "buyer_stats": [
+      {
+        "label": "Male",
+        "count": 1054,
+        "pct": 43.0,
+        "color": "#0EA861"
+      },
+      {
+        "label": "Female",
+        "count": 919,
+        "pct": 37.4,
+        "color": "#8B5CF6"
+      },
+      {
+        "label": "Others",
+        "count": 481,
+        "pct": 19.6,
+        "color": "#F59E0B"
+      }
+    ],
+    "customers_series": [
+      {
+        "year_month": "2025-12",
+        "label": "Dec",
+        "new_customers": 50,
+        "repeated_customers": 76
+      },
+      {
+        "year_month": "2026-01",
+        "label": "Jan",
+        "new_customers": 30,
+        "repeated_customers": 73
+      },
+      {
+        "year_month": "2026-02",
+        "label": "Feb",
+        "new_customers": 33,
+        "repeated_customers": 87
+      },
+      {
+        "year_month": "2026-03",
+        "label": "Mar",
+        "new_customers": 21,
+        "repeated_customers": 101
+      },
+      {
+        "year_month": "2026-04",
+        "label": "Apr",
+        "new_customers": 20,
+        "repeated_customers": 102
+      },
+      {
+        "year_month": "2026-05",
+        "label": "May",
+        "new_customers": 12,
+        "repeated_customers": 105
+      },
+      {
+        "year_month": "2026-06",
+        "label": "Jun",
+        "new_customers": 16,
+        "repeated_customers": 122
+      },
+      {
+        "year_month": "2026-07",
+        "label": "Jul",
+        "new_customers": 14,
+        "repeated_customers": 128
+      },
+      {
+        "year_month": "2026-08",
+        "label": "Aug",
+        "new_customers": 9,
+        "repeated_customers": 175
+      },
+      {
+        "year_month": "2026-09",
+        "label": "Sep",
+        "new_customers": 13,
+        "repeated_customers": 206
+      },
+      {
+        "year_month": "2026-10",
+        "label": "Oct",
+        "new_customers": 5,
+        "repeated_customers": 273
+      },
+      {
+        "year_month": "2026-11",
+        "label": "Nov",
+        "new_customers": 0,
+        "repeated_customers": 275
+      }
+    ],
+    "customer_statistics": [
+      {
+        "label": "Repeat Customer Rate",
+        "value": 88.4,
+        "delta": "+15%",
+        "color": "#0EA861"
+      },
+      {
+        "label": "Avg. Conversion Rate",
+        "value": 79.4,
+        "delta": "+29%",
+        "color": "#F59E0B"
+      },
+      {
+        "label": "New Customers Share",
+        "value": 11.6,
+        "delta": "+25%",
+        "color": "#8B5CF6"
+      }
+    ],
+    "recent_orders": [
+      {
+        "order_id": 568322,
+        "product_id": "P106",
+        "product_name": "iPad Air 11-inch",
+        "category": "Smartphones & Electronics",
+        "customer_name": "Benjamin Brown",
+        "country": "India",
+        "order_date": "30/11/2026",
+        "quantity": 1,
+        "unit_price": 582.99,
+        "total_amount": 524.69,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 575968,
+        "product_id": "P304",
+        "product_name": "CloudStride Running Sneakers",
+        "category": "Fashion & Apparel",
+        "customer_name": "Emma Muller",
+        "country": "United Kingdom",
+        "order_date": "30/11/2026",
+        "quantity": 1,
+        "unit_price": 133.38,
+        "total_amount": 120.04,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 574730,
+        "product_id": "P403",
+        "product_name": "AirPure HEPA Purifier",
+        "category": "Home & Living",
+        "customer_name": "Evelyn Taylor",
+        "country": "United Kingdom",
+        "order_date": "30/11/2026",
+        "quantity": 2,
+        "unit_price": 200.39,
+        "total_amount": 340.66,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 567597,
+        "product_id": "P501",
+        "product_name": "HydraGlow Vitamin C Serum",
+        "category": "Beauty & Personal Care",
+        "customer_name": "Isabella Walker",
+        "country": "Australia",
+        "order_date": "30/11/2026",
+        "quantity": 1,
+        "unit_price": 54.23,
+        "total_amount": 48.81,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 577009,
+        "product_id": "P301",
+        "product_name": "Minimalist Trench Coat",
+        "category": "Fashion & Apparel",
+        "customer_name": "Elijah Walker",
+        "country": "Australia",
+        "order_date": "29/11/2026",
+        "quantity": 2,
+        "unit_price": 182.07,
+        "total_amount": 309.52,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 574307,
+        "product_id": "P401",
+        "product_name": "Smart Espresso Brewer",
+        "category": "Home & Living",
+        "customer_name": "Charlotte Wilson",
+        "country": "United Kingdom",
+        "order_date": "29/11/2026",
+        "quantity": 1,
+        "unit_price": 282.41,
+        "total_amount": 254.17,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 569778,
+        "product_id": "P402",
+        "product_name": "Nordic Ceramic Lamp",
+        "category": "Home & Living",
+        "customer_name": "Sebastian Brown",
+        "country": "India",
+        "order_date": "29/11/2026",
+        "quantity": 1,
+        "unit_price": 90.76,
+        "total_amount": 81.68,
+        "order_status": "Completed"
+      },
+      {
+        "order_id": 577069,
+        "product_id": "P402",
+        "product_name": "Nordic Ceramic Lamp",
+        "category": "Home & Living",
+        "customer_name": "Henry Smith",
+        "country": "Switzerland",
+        "order_date": "29/11/2026",
+        "quantity": 1,
+        "unit_price": 89.06,
+        "total_amount": 80.15,
+        "order_status": "Completed"
+      }
+    ],
+    "preprocessing": {
+      "raw_rows": 2908,
+      "cleaned_rows": 2896,
+      "completed_orders": 2288,
+      "abandoned_carts": 393,
+      "returned_orders": 215,
+      "duplicates_removed": 12,
+      "missing_values_imputed": 143,
+      "unique_customers": 620,
+      "unique_products": 21,
+      "date_min": "2025-07-04",
+      "date_max": "2026-11-30"
+    }
+  },
+  "products": {
+    "categories": [
+      {
+        "category": "Smartphones & Electronics",
+        "revenue": 602998.95,
+        "units_sold": 741,
+        "avg_rating": 4.32,
+        "product_count": 6
+      },
+      {
+        "category": "Wearables & Audio",
+        "revenue": 182319.95,
+        "units_sold": 565,
+        "avg_rating": 4.31,
+        "product_count": 4
+      },
+      {
+        "category": "Home & Living",
+        "revenue": 101539.37,
+        "units_sold": 680,
+        "avg_rating": 4.31,
+        "product_count": 4
+      },
+      {
+        "category": "Fashion & Apparel",
+        "revenue": 87721.86,
+        "units_sold": 656,
+        "avg_rating": 4.27,
+        "product_count": 4
+      },
+      {
+        "category": "Beauty & Personal Care",
+        "revenue": 35642.85,
+        "units_sold": 624,
+        "avg_rating": 4.35,
+        "product_count": 3
+      }
+    ],
+    "products": [
+      {
+        "product_id": "P105",
+        "product_name": "MacBook Air M3",
+        "category": "Smartphones & Electronics",
+        "avg_price": 1148.58,
+        "units_sold": 133,
+        "revenue": 140692.63,
+        "conversion_rate": 45.9,
+        "avg_rating": 4.29
+      },
+      {
+        "product_id": "P101",
+        "product_name": "iPhone 15 Pro Max",
+        "category": "Smartphones & Electronics",
+        "avg_price": 964.3,
+        "units_sold": 149,
+        "revenue": 135573.14,
+        "conversion_rate": 50.3,
+        "avg_rating": 4.28
+      },
+      {
+        "product_id": "P104",
+        "product_name": "Samsung Galaxy S24 Ultra",
+        "category": "Smartphones & Electronics",
+        "avg_price": 920.61,
+        "units_sold": 122,
+        "revenue": 103584.03,
+        "conversion_rate": 48.6,
+        "avg_rating": 4.31
+      },
+      {
+        "product_id": "P103",
+        "product_name": "iPhone 13",
+        "category": "Smartphones & Electronics",
+        "avg_price": 789.99,
+        "units_sold": 122,
+        "revenue": 92168.34,
+        "conversion_rate": 43.9,
+        "avg_rating": 4.34
+      },
+      {
+        "product_id": "P102",
+        "product_name": "iPhone 14 Pro Max",
+        "category": "Smartphones & Electronics",
+        "avg_price": 697.04,
+        "units_sold": 122,
+        "revenue": 78627.34,
+        "conversion_rate": 49.6,
+        "avg_rating": 4.35
+      },
+      {
+        "product_id": "P203",
+        "product_name": "Apple Watch Series 9",
+        "category": "Wearables & Audio",
+        "avg_price": 398.56,
+        "units_sold": 145,
+        "revenue": 53571.69,
+        "conversion_rate": 44.8,
+        "avg_rating": 4.32
+      },
+      {
+        "product_id": "P204",
+        "product_name": "Garmin Venu 3",
+        "category": "Wearables & Audio",
+        "avg_price": 418.67,
+        "units_sold": 136,
+        "revenue": 53193.42,
+        "conversion_rate": 52.7,
+        "avg_rating": 4.19
+      },
+      {
+        "product_id": "P106",
+        "product_name": "iPad Air 11-inch",
+        "category": "Smartphones & Electronics",
+        "avg_price": 599.17,
+        "units_sold": 93,
+        "revenue": 52353.47,
+        "conversion_rate": 39.1,
+        "avg_rating": 4.33
+      },
+      {
+        "product_id": "P202",
+        "product_name": "Sony WH-1000XM5",
+        "category": "Wearables & Audio",
+        "avg_price": 347.18,
+        "units_sold": 135,
+        "revenue": 43595.43,
+        "conversion_rate": 43.4,
+        "avg_rating": 4.38
+      },
+      {
+        "product_id": "P401",
+        "product_name": "Smart Espresso Brewer",
+        "category": "Home & Living",
+        "avg_price": 278.96,
+        "units_sold": 158,
+        "revenue": 40997.98,
+        "conversion_rate": 48.3,
+        "avg_rating": 4.32
+      },
+      {
+        "product_id": "P403",
+        "product_name": "AirPure HEPA Purifier",
+        "category": "Home & Living",
+        "avg_price": 198.95,
+        "units_sold": 191,
+        "revenue": 35271.52,
+        "conversion_rate": 47.0,
+        "avg_rating": 4.33
+      },
+      {
+        "product_id": "P201",
+        "product_name": "AirPods Pro (2nd Gen)",
+        "category": "Wearables & Audio",
+        "avg_price": 228.99,
+        "units_sold": 149,
+        "revenue": 31959.41,
+        "conversion_rate": 44.7,
+        "avg_rating": 4.35
+      },
+      {
+        "product_id": "P301",
+        "product_name": "Minimalist Trench Coat",
+        "category": "Fashion & Apparel",
+        "avg_price": 184.87,
+        "units_sold": 165,
+        "revenue": 28139.13,
+        "conversion_rate": 47.4,
+        "avg_rating": 4.29
+      },
+      {
+        "product_id": "P304",
+        "product_name": "CloudStride Running Sneakers",
+        "category": "Fashion & Apparel",
+        "avg_price": 132.0,
+        "units_sold": 180,
+        "revenue": 22191.1,
+        "conversion_rate": 47.4,
+        "avg_rating": 4.28
+      },
+      {
+        "product_id": "P303",
+        "product_name": "Urban Leather Crossbody",
+        "category": "Fashion & Apparel",
+        "avg_price": 145.04,
+        "units_sold": 149,
+        "revenue": 20130.59,
+        "conversion_rate": 46.9,
+        "avg_rating": 4.26
+      },
+      {
+        "product_id": "P302",
+        "product_name": "Merino Wool Crewneck",
+        "category": "Fashion & Apparel",
+        "avg_price": 115.06,
+        "units_sold": 162,
+        "revenue": 17261.04,
+        "conversion_rate": 48.5,
+        "avg_rating": 4.23
+      },
+      {
+        "product_id": "P502",
+        "product_name": "Sonic Facial Cleanser",
+        "category": "Beauty & Personal Care",
+        "avg_price": 95.16,
+        "units_sold": 178,
+        "revenue": 15786.31,
+        "conversion_rate": 43.4,
+        "avg_rating": 4.34
+      },
+      {
+        "product_id": "P402",
+        "product_name": "Nordic Ceramic Lamp",
+        "category": "Home & Living",
+        "avg_price": 89.12,
+        "units_sold": 167,
+        "revenue": 14027.96,
+        "conversion_rate": 43.7,
+        "avg_rating": 4.33
+      },
+      {
+        "product_id": "P404",
+        "product_name": "Weighted Linen Throw",
+        "category": "Home & Living",
+        "avg_price": 74.11,
+        "units_sold": 164,
+        "revenue": 11241.91,
+        "conversion_rate": 47.4,
+        "avg_rating": 4.27
+      },
+      {
+        "product_id": "P501",
+        "product_name": "HydraGlow Vitamin C Serum",
+        "category": "Beauty & Personal Care",
+        "avg_price": 54.04,
+        "units_sold": 215,
+        "revenue": 10832.54,
+        "conversion_rate": 46.9,
+        "avg_rating": 4.35
+      },
+      {
+        "product_id": "P503",
+        "product_name": "Botanical Hair Repair Oil",
+        "category": "Beauty & Personal Care",
+        "avg_price": 42.02,
+        "units_sold": 231,
+        "revenue": 9024.0,
+        "conversion_rate": 46.5,
+        "avg_rating": 4.36
+      }
+    ]
+  },
+  "segments": {
+    "n_clusters": 4,
+    "silhouette_score": 0.3277,
+    "elbow": [
+      {
+        "k": 2,
+        "inertia": 907.98,
+        "silhouette": 0.4446
+      },
+      {
+        "k": 3,
+        "inertia": 570.9,
+        "silhouette": 0.4026
+      },
+      {
+        "k": 4,
+        "inertia": 458.73,
+        "silhouette": 0.3277
+      },
+      {
+        "k": 5,
+        "inertia": 400.38,
+        "silhouette": 0.3285
+      },
+      {
+        "k": 6,
+        "inertia": 351.03,
+        "silhouette": 0.3216
+      }
+    ],
+    "segments": [
+      {
+        "cluster_id": 2,
+        "segment_name": "VIP Champions",
+        "description": "High-spend frequent buyers with recent orders",
+        "color": "#0EA861",
+        "customer_count": 171,
+        "share_pct": 28.6,
+        "avg_recency": 36.3,
+        "avg_frequency": 6.6,
+        "avg_monetary": 3736.42,
+        "total_revenue": 638928.23
+      },
+      {
+        "cluster_id": 1,
+        "segment_name": "Loyal Regulars",
+        "description": "Consistent repeat shoppers with steady basket value",
+        "color": "#8B5CF6",
+        "customer_count": 208,
+        "share_pct": 34.8,
+        "avg_recency": 45.4,
+        "avg_frequency": 3.8,
+        "avg_monetary": 1298.48,
+        "total_revenue": 270083.58
+      },
+      {
+        "cluster_id": 0,
+        "segment_name": "At-Risk / Dormant",
+        "description": "Older recency; prime targets for win-back offers",
+        "color": "#F59E0B",
+        "customer_count": 90,
+        "share_pct": 15.1,
+        "avg_recency": 341.5,
+        "avg_frequency": 1.4,
+        "avg_monetary": 521.43,
+        "total_revenue": 46928.84
+      },
+      {
+        "cluster_id": 3,
+        "segment_name": "Promising Buyers",
+        "description": "Recent customers with growing purchase frequency",
+        "color": "#3B82F6",
+        "customer_count": 129,
+        "share_pct": 21.6,
+        "avg_recency": 75.3,
+        "avg_frequency": 1.9,
+        "avg_monetary": 420.79,
+        "total_revenue": 54282.33
+      }
+    ],
+    "scatter_points": [
+      {
+        "customer_id": "CUST-1112",
+        "customer_name": "Olivia Wright",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 229,
+        "frequency": 1,
+        "monetary": 220.99
+      },
+      {
+        "customer_id": "CUST-1297",
+        "customer_name": "Amelia Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 42,
+        "frequency": 4,
+        "monetary": 620.65
+      },
+      {
+        "customer_id": "CUST-1583",
+        "customer_name": "Aria Johnson",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 357,
+        "frequency": 1,
+        "monetary": 728.41
+      },
+      {
+        "customer_id": "CUST-1079",
+        "customer_name": "Mason Hall",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 28,
+        "frequency": 4,
+        "monetary": 2422.89
+      },
+      {
+        "customer_id": "CUST-1186",
+        "customer_name": "Sebastian Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 45,
+        "frequency": 4,
+        "monetary": 2036.08
+      },
+      {
+        "customer_id": "CUST-1294",
+        "customer_name": "James Clark",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 88,
+        "frequency": 2,
+        "monetary": 96.05
+      },
+      {
+        "customer_id": "CUST-1011",
+        "customer_name": "Evelyn Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 6,
+        "frequency": 10,
+        "monetary": 11036.99
+      },
+      {
+        "customer_id": "CUST-1483",
+        "customer_name": "Sophia Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 43,
+        "frequency": 5,
+        "monetary": 2405.3
+      },
+      {
+        "customer_id": "CUST-1080",
+        "customer_name": "Emma Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 75,
+        "frequency": 6,
+        "monetary": 6254.72
+      },
+      {
+        "customer_id": "CUST-1425",
+        "customer_name": "Ava Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 237,
+        "frequency": 3,
+        "monetary": 1395.36
+      },
+      {
+        "customer_id": "CUST-1056",
+        "customer_name": "Isabella Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 4,
+        "frequency": 2,
+        "monetary": 437.67
+      },
+      {
+        "customer_id": "CUST-1120",
+        "customer_name": "Isabella Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 36,
+        "frequency": 6,
+        "monetary": 1147.51
+      },
+      {
+        "customer_id": "CUST-1111",
+        "customer_name": "Ethan Smith",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 378,
+        "frequency": 1,
+        "monetary": 365.74
+      },
+      {
+        "customer_id": "CUST-1609",
+        "customer_name": "Olivia Walker",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 357,
+        "frequency": 1,
+        "monetary": 316.52
+      },
+      {
+        "customer_id": "CUST-1539",
+        "customer_name": "Henry Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 8,
+        "frequency": 7,
+        "monetary": 394.58
+      },
+      {
+        "customer_id": "CUST-1242",
+        "customer_name": "Ava Wright",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 32,
+        "frequency": 3,
+        "monetary": 308.85
+      },
+      {
+        "customer_id": "CUST-1031",
+        "customer_name": "Ethan Clark",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 322,
+        "frequency": 2,
+        "monetary": 811.98
+      },
+      {
+        "customer_id": "CUST-1217",
+        "customer_name": "Mason Wright",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 20,
+        "frequency": 3,
+        "monetary": 324.47
+      },
+      {
+        "customer_id": "CUST-1189",
+        "customer_name": "Lucas Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 20,
+        "frequency": 5,
+        "monetary": 1509.42
+      },
+      {
+        "customer_id": "CUST-1088",
+        "customer_name": "Noah Allen",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 191,
+        "frequency": 2,
+        "monetary": 613.25
+      },
+      {
+        "customer_id": "CUST-1003",
+        "customer_name": "Ava Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 14,
+        "frequency": 2,
+        "monetary": 3643.82
+      },
+      {
+        "customer_id": "CUST-1384",
+        "customer_name": "Sophia Scott",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 27,
+        "frequency": 6,
+        "monetary": 545.57
+      },
+      {
+        "customer_id": "CUST-1551",
+        "customer_name": "Liam Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 39,
+        "frequency": 4,
+        "monetary": 2160.16
+      },
+      {
+        "customer_id": "CUST-1617",
+        "customer_name": "Olivia Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 52,
+        "frequency": 9,
+        "monetary": 7351.22
+      },
+      {
+        "customer_id": "CUST-1380",
+        "customer_name": "Harper Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 47,
+        "frequency": 4,
+        "monetary": 428.76
+      },
+      {
+        "customer_id": "CUST-1327",
+        "customer_name": "Noah King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 18,
+        "frequency": 6,
+        "monetary": 2799.16
+      },
+      {
+        "customer_id": "CUST-1074",
+        "customer_name": "Charlotte Allen",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 377,
+        "frequency": 1,
+        "monetary": 1077.76
+      },
+      {
+        "customer_id": "CUST-1138",
+        "customer_name": "Sophia Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 50,
+        "frequency": 5,
+        "monetary": 630.26
+      },
+      {
+        "customer_id": "CUST-1574",
+        "customer_name": "Lucas Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 45,
+        "frequency": 2,
+        "monetary": 2541.31
+      },
+      {
+        "customer_id": "CUST-1450",
+        "customer_name": "Ethan Brown",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 15,
+        "frequency": 5,
+        "monetary": 2793.53
+      },
+      {
+        "customer_id": "CUST-1616",
+        "customer_name": "Aria Allen",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 23,
+        "frequency": 6,
+        "monetary": 1863.41
+      },
+      {
+        "customer_id": "CUST-1166",
+        "customer_name": "Isabella Wilson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 63,
+        "frequency": 1,
+        "monetary": 113.99
+      },
+      {
+        "customer_id": "CUST-1084",
+        "customer_name": "Sophia Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 74,
+        "frequency": 2,
+        "monetary": 657.48
+      },
+      {
+        "customer_id": "CUST-1266",
+        "customer_name": "James Walker",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 13,
+        "frequency": 4,
+        "monetary": 899.55
+      },
+      {
+        "customer_id": "CUST-1197",
+        "customer_name": "Mia Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 175,
+        "frequency": 1,
+        "monetary": 446.22
+      },
+      {
+        "customer_id": "CUST-1467",
+        "customer_name": "Aria Wright",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 80,
+        "frequency": 3,
+        "monetary": 369.03
+      },
+      {
+        "customer_id": "CUST-1135",
+        "customer_name": "Noah Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 48,
+        "frequency": 4,
+        "monetary": 1191.11
+      },
+      {
+        "customer_id": "CUST-1530",
+        "customer_name": "Liam Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 39,
+        "frequency": 5,
+        "monetary": 814.96
+      },
+      {
+        "customer_id": "CUST-1454",
+        "customer_name": "Lucas Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 34,
+        "frequency": 3,
+        "monetary": 2063.12
+      },
+      {
+        "customer_id": "CUST-1284",
+        "customer_name": "Mia Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 109,
+        "frequency": 4,
+        "monetary": 410.8
+      },
+      {
+        "customer_id": "CUST-1376",
+        "customer_name": "Daniel Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 64,
+        "frequency": 2,
+        "monetary": 1527.38
+      },
+      {
+        "customer_id": "CUST-1030",
+        "customer_name": "Daniel Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 4,
+        "frequency": 4,
+        "monetary": 2318.02
+      },
+      {
+        "customer_id": "CUST-1584",
+        "customer_name": "Harper Brown",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 206,
+        "frequency": 1,
+        "monetary": 178.57
+      },
+      {
+        "customer_id": "CUST-1588",
+        "customer_name": "Henry Muller",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 60,
+        "frequency": 4,
+        "monetary": 3436.61
+      },
+      {
+        "customer_id": "CUST-1025",
+        "customer_name": "Amelia Allen",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 54,
+        "frequency": 2,
+        "monetary": 287.98
+      },
+      {
+        "customer_id": "CUST-1187",
+        "customer_name": "Henry Hall",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 469,
+        "frequency": 1,
+        "monetary": 117.3
+      },
+      {
+        "customer_id": "CUST-1528",
+        "customer_name": "Sebastian Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 86,
+        "frequency": 4,
+        "monetary": 637.11
+      },
+      {
+        "customer_id": "CUST-1106",
+        "customer_name": "Ava Brown",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 342,
+        "frequency": 1,
+        "monetary": 1556.03
+      },
+      {
+        "customer_id": "CUST-1064",
+        "customer_name": "James Scott",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 8,
+        "frequency": 4,
+        "monetary": 1226.63
+      },
+      {
+        "customer_id": "CUST-1587",
+        "customer_name": "Isabella Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 57,
+        "frequency": 3,
+        "monetary": 1244.19
+      },
+      {
+        "customer_id": "CUST-1254",
+        "customer_name": "Sebastian Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 22,
+        "frequency": 9,
+        "monetary": 1813.83
+      },
+      {
+        "customer_id": "CUST-1257",
+        "customer_name": "Henry Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 27,
+        "frequency": 3,
+        "monetary": 2206.84
+      },
+      {
+        "customer_id": "CUST-1103",
+        "customer_name": "Emma Anderson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 30,
+        "frequency": 9,
+        "monetary": 1794.85
+      },
+      {
+        "customer_id": "CUST-1573",
+        "customer_name": "Charlotte Young",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 87,
+        "frequency": 3,
+        "monetary": 273.01
+      },
+      {
+        "customer_id": "CUST-1612",
+        "customer_name": "Henry Muller",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 355,
+        "frequency": 2,
+        "monetary": 271.72
+      },
+      {
+        "customer_id": "CUST-1368",
+        "customer_name": "Henry King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 30,
+        "frequency": 5,
+        "monetary": 3485.58
+      },
+      {
+        "customer_id": "CUST-1214",
+        "customer_name": "Benjamin Wright",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 270,
+        "frequency": 3,
+        "monetary": 419.54
+      },
+      {
+        "customer_id": "CUST-1168",
+        "customer_name": "Mia Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 18,
+        "frequency": 6,
+        "monetary": 4256.54
+      },
+      {
+        "customer_id": "CUST-1140",
+        "customer_name": "Liam Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 23,
+        "frequency": 9,
+        "monetary": 2403.92
+      },
+      {
+        "customer_id": "CUST-1200",
+        "customer_name": "Liam Brown",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 27,
+        "frequency": 2,
+        "monetary": 310.86
+      },
+      {
+        "customer_id": "CUST-1078",
+        "customer_name": "Emma Hall",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 115,
+        "frequency": 1,
+        "monetary": 105.13
+      },
+      {
+        "customer_id": "CUST-1181",
+        "customer_name": "Lucas Walker",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 19,
+        "frequency": 9,
+        "monetary": 6592.31
+      },
+      {
+        "customer_id": "CUST-1340",
+        "customer_name": "Isabella Wright",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 150,
+        "frequency": 1,
+        "monetary": 757.01
+      },
+      {
+        "customer_id": "CUST-1552",
+        "customer_name": "Henry Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 13,
+        "frequency": 4,
+        "monetary": 4033.2
+      },
+      {
+        "customer_id": "CUST-1504",
+        "customer_name": "Lucas Clark",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 6,
+        "frequency": 5,
+        "monetary": 3984.54
+      },
+      {
+        "customer_id": "CUST-1072",
+        "customer_name": "Benjamin Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 90,
+        "frequency": 5,
+        "monetary": 486.4
+      },
+      {
+        "customer_id": "CUST-1579",
+        "customer_name": "Charlotte Walker",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 343,
+        "frequency": 1,
+        "monetary": 880.31
+      },
+      {
+        "customer_id": "CUST-1472",
+        "customer_name": "Daniel Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 47,
+        "frequency": 4,
+        "monetary": 502.62
+      },
+      {
+        "customer_id": "CUST-1083",
+        "customer_name": "Mason Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 174,
+        "frequency": 5,
+        "monetary": 3710.37
+      },
+      {
+        "customer_id": "CUST-1575",
+        "customer_name": "Emma Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 50,
+        "frequency": 5,
+        "monetary": 2307.06
+      },
+      {
+        "customer_id": "CUST-1569",
+        "customer_name": "Olivia Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 18,
+        "frequency": 3,
+        "monetary": 884.18
+      },
+      {
+        "customer_id": "CUST-1007",
+        "customer_name": "Sophia Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 10,
+        "frequency": 5,
+        "monetary": 315.1
+      },
+      {
+        "customer_id": "CUST-1436",
+        "customer_name": "Lucas Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 24,
+        "frequency": 4,
+        "monetary": 560.88
+      },
+      {
+        "customer_id": "CUST-1334",
+        "customer_name": "Mason Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 32,
+        "frequency": 5,
+        "monetary": 593.23
+      },
+      {
+        "customer_id": "CUST-1442",
+        "customer_name": "Henry King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 5,
+        "frequency": 6,
+        "monetary": 1720.56
+      },
+      {
+        "customer_id": "CUST-1553",
+        "customer_name": "Isabella Clark",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 89,
+        "frequency": 2,
+        "monetary": 411.37
+      },
+      {
+        "customer_id": "CUST-1322",
+        "customer_name": "Mason King",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 71,
+        "frequency": 4,
+        "monetary": 2250.17
+      },
+      {
+        "customer_id": "CUST-1247",
+        "customer_name": "Isabella Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 14,
+        "frequency": 2,
+        "monetary": 936.35
+      },
+      {
+        "customer_id": "CUST-1577",
+        "customer_name": "Olivia Anderson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 12,
+        "frequency": 4,
+        "monetary": 2835.26
+      },
+      {
+        "customer_id": "CUST-1341",
+        "customer_name": "Olivia Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 85,
+        "frequency": 4,
+        "monetary": 3351.19
+      },
+      {
+        "customer_id": "CUST-1446",
+        "customer_name": "Lucas King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 26,
+        "frequency": 8,
+        "monetary": 3617.05
+      },
+      {
+        "customer_id": "CUST-1396",
+        "customer_name": "Evelyn Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 9,
+        "frequency": 3,
+        "monetary": 1959.94
+      },
+      {
+        "customer_id": "CUST-1448",
+        "customer_name": "Ava Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 47,
+        "frequency": 1,
+        "monetary": 113.56
+      },
+      {
+        "customer_id": "CUST-1373",
+        "customer_name": "Noah Smith",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 19,
+        "frequency": 3,
+        "monetary": 190.59
+      },
+      {
+        "customer_id": "CUST-1075",
+        "customer_name": "Amelia Scott",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 40,
+        "frequency": 3,
+        "monetary": 358.12
+      },
+      {
+        "customer_id": "CUST-1040",
+        "customer_name": "Mason Young",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 319,
+        "frequency": 1,
+        "monetary": 39.26
+      },
+      {
+        "customer_id": "CUST-1158",
+        "customer_name": "Benjamin King",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 384,
+        "frequency": 1,
+        "monetary": 373.84
+      },
+      {
+        "customer_id": "CUST-1224",
+        "customer_name": "Sophia Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 44,
+        "frequency": 2,
+        "monetary": 221.09
+      },
+      {
+        "customer_id": "CUST-1382",
+        "customer_name": "Elijah Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 78,
+        "frequency": 3,
+        "monetary": 1547.77
+      },
+      {
+        "customer_id": "CUST-1215",
+        "customer_name": "Amelia Scott",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 46,
+        "frequency": 6,
+        "monetary": 1623.41
+      },
+      {
+        "customer_id": "CUST-1243",
+        "customer_name": "Ethan Smith",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 83,
+        "frequency": 2,
+        "monetary": 909.97
+      },
+      {
+        "customer_id": "CUST-1562",
+        "customer_name": "Sophia Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 83,
+        "frequency": 5,
+        "monetary": 3323.17
+      },
+      {
+        "customer_id": "CUST-1061",
+        "customer_name": "Daniel King",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 29,
+        "frequency": 4,
+        "monetary": 1152.86
+      },
+      {
+        "customer_id": "CUST-1310",
+        "customer_name": "Aria Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 70,
+        "frequency": 3,
+        "monetary": 740.48
+      },
+      {
+        "customer_id": "CUST-1268",
+        "customer_name": "Harper Allen",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 181,
+        "frequency": 1,
+        "monetary": 161.74
+      },
+      {
+        "customer_id": "CUST-1289",
+        "customer_name": "Elijah Allen",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 352,
+        "frequency": 1,
+        "monetary": 195.67
+      },
+      {
+        "customer_id": "CUST-1235",
+        "customer_name": "Benjamin Clark",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 163,
+        "frequency": 1,
+        "monetary": 83.16
+      },
+      {
+        "customer_id": "CUST-1012",
+        "customer_name": "Ethan Young",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 36,
+        "frequency": 4,
+        "monetary": 890.98
+      },
+      {
+        "customer_id": "CUST-1316",
+        "customer_name": "Charlotte Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 86,
+        "frequency": 2,
+        "monetary": 1138.56
+      },
+      {
+        "customer_id": "CUST-1085",
+        "customer_name": "Evelyn Hall",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 80,
+        "frequency": 5,
+        "monetary": 1537.31
+      },
+      {
+        "customer_id": "CUST-1092",
+        "customer_name": "Liam Anderson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 86,
+        "frequency": 1,
+        "monetary": 235.04
+      },
+      {
+        "customer_id": "CUST-1213",
+        "customer_name": "Henry Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 30,
+        "frequency": 4,
+        "monetary": 312.17
+      },
+      {
+        "customer_id": "CUST-1554",
+        "customer_name": "Elijah Hall",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 14,
+        "frequency": 3,
+        "monetary": 874.11
+      },
+      {
+        "customer_id": "CUST-1346",
+        "customer_name": "Daniel Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 18,
+        "frequency": 5,
+        "monetary": 998.85
+      },
+      {
+        "customer_id": "CUST-1081",
+        "customer_name": "Mason Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 10,
+        "frequency": 6,
+        "monetary": 5870.0
+      },
+      {
+        "customer_id": "CUST-1350",
+        "customer_name": "Olivia Brown",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 17,
+        "frequency": 2,
+        "monetary": 182.01
+      },
+      {
+        "customer_id": "CUST-1143",
+        "customer_name": "Aria Taylor",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 198,
+        "frequency": 1,
+        "monetary": 108.38
+      },
+      {
+        "customer_id": "CUST-1291",
+        "customer_name": "Olivia Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 19,
+        "frequency": 6,
+        "monetary": 3064.18
+      },
+      {
+        "customer_id": "CUST-1277",
+        "customer_name": "Mason Wright",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 9,
+        "frequency": 9,
+        "monetary": 9900.68
+      },
+      {
+        "customer_id": "CUST-1602",
+        "customer_name": "Charlotte Clark",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 414,
+        "frequency": 2,
+        "monetary": 326.02
+      },
+      {
+        "customer_id": "CUST-1204",
+        "customer_name": "Elijah Anderson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 85,
+        "frequency": 6,
+        "monetary": 2703.31
+      },
+      {
+        "customer_id": "CUST-1363",
+        "customer_name": "Mia Johnson",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 323,
+        "frequency": 1,
+        "monetary": 134.64
+      },
+      {
+        "customer_id": "CUST-1323",
+        "customer_name": "Charlotte Clark",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 4,
+        "frequency": 1,
+        "monetary": 1762.7
+      },
+      {
+        "customer_id": "CUST-1369",
+        "customer_name": "Aria Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 59,
+        "frequency": 3,
+        "monetary": 1425.38
+      },
+      {
+        "customer_id": "CUST-1383",
+        "customer_name": "Daniel Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 37,
+        "frequency": 3,
+        "monetary": 582.7
+      },
+      {
+        "customer_id": "CUST-1411",
+        "customer_name": "Daniel Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 87,
+        "frequency": 7,
+        "monetary": 4947.54
+      },
+      {
+        "customer_id": "CUST-1447",
+        "customer_name": "Liam Hall",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 162,
+        "frequency": 1,
+        "monetary": 132.53
+      },
+      {
+        "customer_id": "CUST-1151",
+        "customer_name": "James Brown",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 74,
+        "frequency": 1,
+        "monetary": 347.31
+      },
+      {
+        "customer_id": "CUST-1509",
+        "customer_name": "Mia Hall",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 16,
+        "frequency": 4,
+        "monetary": 1492.49
+      },
+      {
+        "customer_id": "CUST-1452",
+        "customer_name": "Harper Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 61,
+        "frequency": 2,
+        "monetary": 255.96
+      },
+      {
+        "customer_id": "CUST-1148",
+        "customer_name": "Evelyn Walker",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 35,
+        "frequency": 6,
+        "monetary": 3110.17
+      },
+      {
+        "customer_id": "CUST-1010",
+        "customer_name": "Benjamin Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 23,
+        "frequency": 4,
+        "monetary": 555.18
+      },
+      {
+        "customer_id": "CUST-1387",
+        "customer_name": "Mia Scott",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 3,
+        "frequency": 4,
+        "monetary": 1141.74
+      },
+      {
+        "customer_id": "CUST-1537",
+        "customer_name": "Evelyn Brown",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 315,
+        "frequency": 2,
+        "monetary": 448.18
+      },
+      {
+        "customer_id": "CUST-1193",
+        "customer_name": "Sebastian Brown",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 382,
+        "frequency": 2,
+        "monetary": 230.06
+      },
+      {
+        "customer_id": "CUST-1134",
+        "customer_name": "Ava Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 3,
+        "frequency": 7,
+        "monetary": 7423.79
+      },
+      {
+        "customer_id": "CUST-1578",
+        "customer_name": "Mason Anderson",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 307,
+        "frequency": 2,
+        "monetary": 217.52
+      },
+      {
+        "customer_id": "CUST-1353",
+        "customer_name": "Elijah Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 82,
+        "frequency": 2,
+        "monetary": 269.27
+      },
+      {
+        "customer_id": "CUST-1607",
+        "customer_name": "Ava Smith",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 5,
+        "frequency": 2,
+        "monetary": 606.54
+      },
+      {
+        "customer_id": "CUST-1460",
+        "customer_name": "Daniel Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 44,
+        "frequency": 3,
+        "monetary": 356.86
+      },
+      {
+        "customer_id": "CUST-1086",
+        "customer_name": "Mason King",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 33,
+        "frequency": 5,
+        "monetary": 661.18
+      },
+      {
+        "customer_id": "CUST-1480",
+        "customer_name": "Noah Allen",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 110,
+        "frequency": 3,
+        "monetary": 364.02
+      },
+      {
+        "customer_id": "CUST-1182",
+        "customer_name": "Sebastian Anderson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 74,
+        "frequency": 1,
+        "monetary": 161.85
+      },
+      {
+        "customer_id": "CUST-1156",
+        "customer_name": "Ethan Scott",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 86,
+        "frequency": 3,
+        "monetary": 617.43
+      },
+      {
+        "customer_id": "CUST-1466",
+        "customer_name": "Mason Allen",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 11,
+        "frequency": 9,
+        "monetary": 9031.62
+      },
+      {
+        "customer_id": "CUST-1201",
+        "customer_name": "Henry Wright",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 55,
+        "frequency": 4,
+        "monetary": 5445.39
+      },
+      {
+        "customer_id": "CUST-1077",
+        "customer_name": "Mason Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 18,
+        "frequency": 4,
+        "monetary": 1232.07
+      },
+      {
+        "customer_id": "CUST-1094",
+        "customer_name": "Sophia Walker",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 175,
+        "frequency": 2,
+        "monetary": 1647.66
+      },
+      {
+        "customer_id": "CUST-1546",
+        "customer_name": "Olivia Young",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 35,
+        "frequency": 10,
+        "monetary": 3543.84
+      },
+      {
+        "customer_id": "CUST-1069",
+        "customer_name": "Ava Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 25,
+        "frequency": 3,
+        "monetary": 1757.56
+      },
+      {
+        "customer_id": "CUST-1016",
+        "customer_name": "Noah Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 6,
+        "frequency": 6,
+        "monetary": 3588.39
+      },
+      {
+        "customer_id": "CUST-1209",
+        "customer_name": "Mason Scott",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 5,
+        "frequency": 6,
+        "monetary": 4936.47
+      },
+      {
+        "customer_id": "CUST-1161",
+        "customer_name": "Elijah Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 55,
+        "frequency": 3,
+        "monetary": 1817.06
+      },
+      {
+        "customer_id": "CUST-1090",
+        "customer_name": "Amelia Wright",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 388,
+        "frequency": 1,
+        "monetary": 528.63
+      },
+      {
+        "customer_id": "CUST-1512",
+        "customer_name": "Daniel Young",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 39,
+        "frequency": 1,
+        "monetary": 281.62
+      },
+      {
+        "customer_id": "CUST-1119",
+        "customer_name": "Evelyn Walker",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 34,
+        "frequency": 6,
+        "monetary": 3894.05
+      },
+      {
+        "customer_id": "CUST-1394",
+        "customer_name": "Charlotte Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 15,
+        "frequency": 3,
+        "monetary": 859.63
+      },
+      {
+        "customer_id": "CUST-1417",
+        "customer_name": "Liam Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 28,
+        "frequency": 8,
+        "monetary": 2597.26
+      },
+      {
+        "customer_id": "CUST-1034",
+        "customer_name": "Liam Brown",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 291,
+        "frequency": 1,
+        "monetary": 805.71
+      },
+      {
+        "customer_id": "CUST-1001",
+        "customer_name": "Aria Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 47,
+        "frequency": 3,
+        "monetary": 2514.45
+      },
+      {
+        "customer_id": "CUST-1614",
+        "customer_name": "Charlotte Anderson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 34,
+        "frequency": 3,
+        "monetary": 443.77
+      },
+      {
+        "customer_id": "CUST-1586",
+        "customer_name": "Mason Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 64,
+        "frequency": 4,
+        "monetary": 1587.9
+      },
+      {
+        "customer_id": "CUST-1357",
+        "customer_name": "Benjamin Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 90,
+        "frequency": 6,
+        "monetary": 2631.65
+      },
+      {
+        "customer_id": "CUST-1343",
+        "customer_name": "Lucas Clark",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 186,
+        "frequency": 1,
+        "monetary": 927.79
+      },
+      {
+        "customer_id": "CUST-1568",
+        "customer_name": "Harper Walker",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 57,
+        "frequency": 5,
+        "monetary": 792.01
+      },
+      {
+        "customer_id": "CUST-1253",
+        "customer_name": "Mason Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 27,
+        "frequency": 3,
+        "monetary": 2216.66
+      },
+      {
+        "customer_id": "CUST-1023",
+        "customer_name": "Lucas Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 62,
+        "frequency": 4,
+        "monetary": 1072.91
+      },
+      {
+        "customer_id": "CUST-1453",
+        "customer_name": "Ethan Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 55,
+        "frequency": 4,
+        "monetary": 659.0
+      },
+      {
+        "customer_id": "CUST-1118",
+        "customer_name": "Benjamin Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 27,
+        "frequency": 4,
+        "monetary": 1209.49
+      },
+      {
+        "customer_id": "CUST-1091",
+        "customer_name": "Sebastian Allen",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 64,
+        "frequency": 5,
+        "monetary": 5133.32
+      },
+      {
+        "customer_id": "CUST-1377",
+        "customer_name": "Mason Wright",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 45,
+        "frequency": 8,
+        "monetary": 10031.38
+      },
+      {
+        "customer_id": "CUST-1216",
+        "customer_name": "Elijah Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 5,
+        "frequency": 4,
+        "monetary": 690.85
+      },
+      {
+        "customer_id": "CUST-1019",
+        "customer_name": "Charlotte Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 33,
+        "frequency": 3,
+        "monetary": 190.07
+      },
+      {
+        "customer_id": "CUST-1608",
+        "customer_name": "Noah King",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 88,
+        "frequency": 4,
+        "monetary": 761.57
+      },
+      {
+        "customer_id": "CUST-1331",
+        "customer_name": "Olivia Muller",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 83,
+        "frequency": 5,
+        "monetary": 4021.07
+      },
+      {
+        "customer_id": "CUST-1147",
+        "customer_name": "Daniel Smith",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 23,
+        "frequency": 2,
+        "monetary": 1398.16
+      },
+      {
+        "customer_id": "CUST-1313",
+        "customer_name": "Elijah Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 34,
+        "frequency": 5,
+        "monetary": 1197.59
+      },
+      {
+        "customer_id": "CUST-1283",
+        "customer_name": "Sophia Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 30,
+        "frequency": 9,
+        "monetary": 2408.33
+      },
+      {
+        "customer_id": "CUST-1557",
+        "customer_name": "Benjamin Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 28,
+        "frequency": 2,
+        "monetary": 307.77
+      },
+      {
+        "customer_id": "CUST-1522",
+        "customer_name": "James Muller",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 4,
+        "frequency": 2,
+        "monetary": 353.84
+      },
+      {
+        "customer_id": "CUST-1259",
+        "customer_name": "Evelyn Smith",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 261,
+        "frequency": 2,
+        "monetary": 501.27
+      },
+      {
+        "customer_id": "CUST-1296",
+        "customer_name": "Daniel Wilson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 13,
+        "frequency": 3,
+        "monetary": 1658.47
+      },
+      {
+        "customer_id": "CUST-1543",
+        "customer_name": "James Smith",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 80,
+        "frequency": 2,
+        "monetary": 561.61
+      },
+      {
+        "customer_id": "CUST-1412",
+        "customer_name": "Olivia Brown",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 86,
+        "frequency": 6,
+        "monetary": 1145.29
+      },
+      {
+        "customer_id": "CUST-1170",
+        "customer_name": "Isabella Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 30,
+        "frequency": 5,
+        "monetary": 3652.6
+      },
+      {
+        "customer_id": "CUST-1055",
+        "customer_name": "Ethan Clark",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 12,
+        "frequency": 4,
+        "monetary": 4491.78
+      },
+      {
+        "customer_id": "CUST-1301",
+        "customer_name": "Sophia Brown",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 48,
+        "frequency": 10,
+        "monetary": 2192.89
+      },
+      {
+        "customer_id": "CUST-1047",
+        "customer_name": "Sebastian Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 29,
+        "frequency": 6,
+        "monetary": 685.12
+      },
+      {
+        "customer_id": "CUST-1095",
+        "customer_name": "Ava Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 48,
+        "frequency": 4,
+        "monetary": 1127.43
+      },
+      {
+        "customer_id": "CUST-1273",
+        "customer_name": "Harper Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 30,
+        "frequency": 5,
+        "monetary": 1366.33
+      },
+      {
+        "customer_id": "CUST-1110",
+        "customer_name": "Elijah Walker",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 457,
+        "frequency": 2,
+        "monetary": 305.23
+      },
+      {
+        "customer_id": "CUST-1281",
+        "customer_name": "Mia Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 76,
+        "frequency": 5,
+        "monetary": 3723.5
+      },
+      {
+        "customer_id": "CUST-1620",
+        "customer_name": "Ava Wilson",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 376,
+        "frequency": 1,
+        "monetary": 115.42
+      },
+      {
+        "customer_id": "CUST-1494",
+        "customer_name": "Noah Allen",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 34,
+        "frequency": 5,
+        "monetary": 4563.44
+      },
+      {
+        "customer_id": "CUST-1619",
+        "customer_name": "Lucas Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 26,
+        "frequency": 5,
+        "monetary": 841.7
+      },
+      {
+        "customer_id": "CUST-1395",
+        "customer_name": "Sophia Young",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 49,
+        "frequency": 1,
+        "monetary": 323.1
+      },
+      {
+        "customer_id": "CUST-1482",
+        "customer_name": "Liam Anderson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 57,
+        "frequency": 2,
+        "monetary": 485.32
+      },
+      {
+        "customer_id": "CUST-1497",
+        "customer_name": "Emma Muller",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 1,
+        "frequency": 2,
+        "monetary": 218.13
+      },
+      {
+        "customer_id": "CUST-1406",
+        "customer_name": "Olivia Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 107,
+        "frequency": 3,
+        "monetary": 619.17
+      },
+      {
+        "customer_id": "CUST-1274",
+        "customer_name": "Henry King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 16,
+        "frequency": 7,
+        "monetary": 1975.34
+      },
+      {
+        "customer_id": "CUST-1495",
+        "customer_name": "Ava Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 11,
+        "frequency": 9,
+        "monetary": 2738.75
+      },
+      {
+        "customer_id": "CUST-1485",
+        "customer_name": "Aria Allen",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 21,
+        "frequency": 5,
+        "monetary": 1300.83
+      },
+      {
+        "customer_id": "CUST-1070",
+        "customer_name": "Daniel Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 55,
+        "frequency": 3,
+        "monetary": 587.47
+      },
+      {
+        "customer_id": "CUST-1238",
+        "customer_name": "Ava Hall",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 52,
+        "frequency": 10,
+        "monetary": 2665.97
+      },
+      {
+        "customer_id": "CUST-1415",
+        "customer_name": "Amelia Muller",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 33,
+        "frequency": 8,
+        "monetary": 1433.71
+      },
+      {
+        "customer_id": "CUST-1287",
+        "customer_name": "Mason Young",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 407,
+        "frequency": 1,
+        "monetary": 190.4
+      },
+      {
+        "customer_id": "CUST-1532",
+        "customer_name": "Evelyn Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 11,
+        "frequency": 2,
+        "monetary": 705.34
+      },
+      {
+        "customer_id": "CUST-1362",
+        "customer_name": "Olivia Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 5,
+        "frequency": 6,
+        "monetary": 2666.21
+      },
+      {
+        "customer_id": "CUST-1523",
+        "customer_name": "Olivia Johnson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 8,
+        "frequency": 6,
+        "monetary": 5671.36
+      },
+      {
+        "customer_id": "CUST-1152",
+        "customer_name": "Sebastian Johnson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 44,
+        "frequency": 3,
+        "monetary": 1929.99
+      },
+      {
+        "customer_id": "CUST-1127",
+        "customer_name": "Isabella Muller",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 2,
+        "frequency": 2,
+        "monetary": 339.03
+      },
+      {
+        "customer_id": "CUST-1565",
+        "customer_name": "Emma Clark",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 30,
+        "frequency": 4,
+        "monetary": 625.73
+      },
+      {
+        "customer_id": "CUST-1479",
+        "customer_name": "Mason Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 16,
+        "frequency": 4,
+        "monetary": 475.05
+      },
+      {
+        "customer_id": "CUST-1190",
+        "customer_name": "Benjamin King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 13,
+        "frequency": 7,
+        "monetary": 1437.36
+      },
+      {
+        "customer_id": "CUST-1234",
+        "customer_name": "Elijah Brown",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 52,
+        "frequency": 4,
+        "monetary": 3791.48
+      },
+      {
+        "customer_id": "CUST-1300",
+        "customer_name": "Daniel King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 30,
+        "frequency": 9,
+        "monetary": 4443.61
+      },
+      {
+        "customer_id": "CUST-1256",
+        "customer_name": "James Muller",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 2,
+        "frequency": 6,
+        "monetary": 3196.2
+      },
+      {
+        "customer_id": "CUST-1299",
+        "customer_name": "Sophia Wilson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 51,
+        "frequency": 7,
+        "monetary": 7712.35
+      },
+      {
+        "customer_id": "CUST-1258",
+        "customer_name": "Ethan Taylor",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 2,
+        "frequency": 2,
+        "monetary": 1081.45
+      },
+      {
+        "customer_id": "CUST-1456",
+        "customer_name": "Ava King",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 85,
+        "frequency": 5,
+        "monetary": 2474.49
+      },
+      {
+        "customer_id": "CUST-1378",
+        "customer_name": "Amelia Johnson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 135,
+        "frequency": 1,
+        "monetary": 911.65
+      },
+      {
+        "customer_id": "CUST-1570",
+        "customer_name": "Benjamin Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 4,
+        "frequency": 6,
+        "monetary": 1289.25
+      },
+      {
+        "customer_id": "CUST-1468",
+        "customer_name": "Lucas Allen",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 5,
+        "frequency": 6,
+        "monetary": 4228.25
+      },
+      {
+        "customer_id": "CUST-1116",
+        "customer_name": "Mason Hall",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 138,
+        "frequency": 1,
+        "monetary": 234.36
+      },
+      {
+        "customer_id": "CUST-1208",
+        "customer_name": "Amelia Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 8,
+        "frequency": 7,
+        "monetary": 1711.02
+      },
+      {
+        "customer_id": "CUST-1144",
+        "customer_name": "Amelia Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 77,
+        "frequency": 3,
+        "monetary": 428.32
+      },
+      {
+        "customer_id": "CUST-1365",
+        "customer_name": "Sebastian Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 18,
+        "frequency": 5,
+        "monetary": 1191.56
+      },
+      {
+        "customer_id": "CUST-1008",
+        "customer_name": "Henry Smith",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 2,
+        "frequency": 7,
+        "monetary": 1029.08
+      },
+      {
+        "customer_id": "CUST-1535",
+        "customer_name": "James Wright",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 122,
+        "frequency": 2,
+        "monetary": 247.11
+      },
+      {
+        "customer_id": "CUST-1020",
+        "customer_name": "Lucas Wright",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 4,
+        "frequency": 7,
+        "monetary": 1570.38
+      },
+      {
+        "customer_id": "CUST-1176",
+        "customer_name": "Emma Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 160,
+        "frequency": 2,
+        "monetary": 138.92
+      },
+      {
+        "customer_id": "CUST-1465",
+        "customer_name": "Daniel Wilson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 41,
+        "frequency": 2,
+        "monetary": 601.11
+      },
+      {
+        "customer_id": "CUST-1057",
+        "customer_name": "Harper Scott",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 21,
+        "frequency": 3,
+        "monetary": 1850.98
+      },
+      {
+        "customer_id": "CUST-1311",
+        "customer_name": "Noah Wright",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 64,
+        "frequency": 2,
+        "monetary": 2125.54
+      },
+      {
+        "customer_id": "CUST-1347",
+        "customer_name": "Olivia Hall",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 58,
+        "frequency": 3,
+        "monetary": 3193.01
+      },
+      {
+        "customer_id": "CUST-1464",
+        "customer_name": "Elijah Smith",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 25,
+        "frequency": 5,
+        "monetary": 1361.6
+      },
+      {
+        "customer_id": "CUST-1333",
+        "customer_name": "Elijah Taylor",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 44,
+        "frequency": 4,
+        "monetary": 4352.1
+      },
+      {
+        "customer_id": "CUST-1320",
+        "customer_name": "Noah Walker",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 40,
+        "frequency": 4,
+        "monetary": 2631.41
+      },
+      {
+        "customer_id": "CUST-1050",
+        "customer_name": "Isabella Walker",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 1,
+        "frequency": 9,
+        "monetary": 9713.69
+      },
+      {
+        "customer_id": "CUST-1534",
+        "customer_name": "Mason Wright",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 62,
+        "frequency": 4,
+        "monetary": 4553.36
+      },
+      {
+        "customer_id": "CUST-1026",
+        "customer_name": "Ethan Wilson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 48,
+        "frequency": 2,
+        "monetary": 437.68
+      },
+      {
+        "customer_id": "CUST-1455",
+        "customer_name": "Noah Clark",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 6,
+        "frequency": 4,
+        "monetary": 5511.1
+      },
+      {
+        "customer_id": "CUST-1226",
+        "customer_name": "Amelia Anderson",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 25,
+        "frequency": 5,
+        "monetary": 4261.68
+      },
+      {
+        "customer_id": "CUST-1359",
+        "customer_name": "Mia Anderson",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 117,
+        "frequency": 3,
+        "monetary": 713.52
+      },
+      {
+        "customer_id": "CUST-1307",
+        "customer_name": "Daniel Muller",
+        "segment_name": "Loyal Regulars",
+        "color": "#8B5CF6",
+        "recency": 15,
+        "frequency": 4,
+        "monetary": 847.41
+      },
+      {
+        "customer_id": "CUST-1043",
+        "customer_name": "Charlotte Wilson",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 207,
+        "frequency": 2,
+        "monetary": 840.68
+      },
+      {
+        "customer_id": "CUST-1429",
+        "customer_name": "Sebastian Walker",
+        "segment_name": "Promising Buyers",
+        "color": "#3B82F6",
+        "recency": 156,
+        "frequency": 2,
+        "monetary": 631.33
+      },
+      {
+        "customer_id": "CUST-1270",
+        "customer_name": "Elijah Johnson",
+        "segment_name": "At-Risk / Dormant",
+        "color": "#F59E0B",
+        "recency": 407,
+        "frequency": 1,
+        "monetary": 771.33
+      },
+      {
+        "customer_id": "CUST-1594",
+        "customer_name": "Ava Clark",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 11,
+        "frequency": 9,
+        "monetary": 8149.42
+      },
+      {
+        "customer_id": "CUST-1286",
+        "customer_name": "Harper Brown",
+        "segment_name": "VIP Champions",
+        "color": "#0EA861",
+        "recency": 10,
+        "frequency": 5,
+        "monetary": 4967.98
+      }
+    ],
+    "sample_customers": [
+      {
+        "customer_id": "CUST-1011",
+        "customer_name": "Evelyn Taylor",
+        "segment_name": "VIP Champions",
+        "monetary": 11036.99
+      },
+      {
+        "customer_id": "CUST-1298",
+        "customer_name": "Isabella Brown",
+        "segment_name": "VIP Champions",
+        "monetary": 10719.16
+      },
+      {
+        "customer_id": "CUST-1377",
+        "customer_name": "Mason Wright",
+        "segment_name": "VIP Champions",
+        "monetary": 10031.38
+      },
+      {
+        "customer_id": "CUST-1277",
+        "customer_name": "Mason Wright",
+        "segment_name": "VIP Champions",
+        "monetary": 9900.68
+      },
+      {
+        "customer_id": "CUST-1050",
+        "customer_name": "Isabella Walker",
+        "segment_name": "VIP Champions",
+        "monetary": 9713.69
+      },
+      {
+        "customer_id": "CUST-1550",
+        "customer_name": "Evelyn Hall",
+        "segment_name": "VIP Champions",
+        "monetary": 9117.66
+      },
+      {
+        "customer_id": "CUST-1466",
+        "customer_name": "Mason Allen",
+        "segment_name": "VIP Champions",
+        "monetary": 9031.62
+      },
+      {
+        "customer_id": "CUST-1188",
+        "customer_name": "Charlotte Walker",
+        "segment_name": "VIP Champions",
+        "monetary": 8359.28
+      },
+      {
+        "customer_id": "CUST-1594",
+        "customer_name": "Ava Clark",
+        "segment_name": "VIP Champions",
+        "monetary": 8149.42
+      },
+      {
+        "customer_id": "CUST-1017",
+        "customer_name": "Henry Taylor",
+        "segment_name": "VIP Champions",
+        "monetary": 7763.62
+      },
+      {
+        "customer_id": "CUST-1299",
+        "customer_name": "Sophia Wilson",
+        "segment_name": "VIP Champions",
+        "monetary": 7712.35
+      },
+      {
+        "customer_id": "CUST-1134",
+        "customer_name": "Ava Taylor",
+        "segment_name": "VIP Champions",
+        "monetary": 7423.79
+      },
+      {
+        "customer_id": "CUST-1617",
+        "customer_name": "Olivia Wilson",
+        "segment_name": "VIP Champions",
+        "monetary": 7351.22
+      },
+      {
+        "customer_id": "CUST-1219",
+        "customer_name": "Isabella Clark",
+        "segment_name": "VIP Champions",
+        "monetary": 6743.61
+      },
+      {
+        "customer_id": "CUST-1163",
+        "customer_name": "Mason Brown",
+        "segment_name": "VIP Champions",
+        "monetary": 6595.78
+      },
+      {
+        "customer_id": "CUST-1181",
+        "customer_name": "Lucas Walker",
+        "segment_name": "VIP Champions",
+        "monetary": 6592.31
+      },
+      {
+        "customer_id": "CUST-1080",
+        "customer_name": "Emma Johnson",
+        "segment_name": "VIP Champions",
+        "monetary": 6254.72
+      },
+      {
+        "customer_id": "CUST-1149",
+        "customer_name": "Benjamin Muller",
+        "segment_name": "VIP Champions",
+        "monetary": 5911.88
+      },
+      {
+        "customer_id": "CUST-1081",
+        "customer_name": "Mason Johnson",
+        "segment_name": "VIP Champions",
+        "monetary": 5870.0
+      },
+      {
+        "customer_id": "CUST-1251",
+        "customer_name": "Emma Brown",
+        "segment_name": "VIP Champions",
+        "monetary": 5804.63
+      },
+      {
+        "customer_id": "CUST-1523",
+        "customer_name": "Olivia Johnson",
+        "segment_name": "VIP Champions",
+        "monetary": 5671.36
+      },
+      {
+        "customer_id": "CUST-1564",
+        "customer_name": "Lucas Wilson",
+        "segment_name": "VIP Champions",
+        "monetary": 5635.66
+      },
+      {
+        "customer_id": "CUST-1470",
+        "customer_name": "Liam Taylor",
+        "segment_name": "VIP Champions",
+        "monetary": 5542.75
+      },
+      {
+        "customer_id": "CUST-1455",
+        "customer_name": "Noah Clark",
+        "segment_name": "VIP Champions",
+        "monetary": 5511.1
+      },
+      {
+        "customer_id": "CUST-1207",
+        "customer_name": "Mason Muller",
+        "segment_name": "VIP Champions",
+        "monetary": 5483.65
+      },
+      {
+        "customer_id": "CUST-1201",
+        "customer_name": "Henry Wright",
+        "segment_name": "VIP Champions",
+        "monetary": 5445.39
+      },
+      {
+        "customer_id": "CUST-1002",
+        "customer_name": "Isabella Brown",
+        "segment_name": "VIP Champions",
+        "monetary": 5419.04
+      },
+      {
+        "customer_id": "CUST-1405",
+        "customer_name": "Benjamin Wright",
+        "segment_name": "VIP Champions",
+        "monetary": 5412.2
+      },
+      {
+        "customer_id": "CUST-1615",
+        "customer_name": "Sebastian Hall",
+        "segment_name": "VIP Champions",
+        "monetary": 5336.47
+      },
+      {
+        "customer_id": "CUST-1309",
+        "customer_name": "Lucas Young",
+        "segment_name": "VIP Champions",
+        "monetary": 5325.49
+      }
+    ]
+  },
+  "forecast": {
+    "historical": [
+      {
+        "year_month": "2025-07",
+        "actual_revenue": 9951.45,
+        "fitted_revenue": 14443.28,
+        "orders": 36,
+        "new_customers": 35,
+        "repeated_customers": 1
+      },
+      {
+        "year_month": "2025-08",
+        "actual_revenue": 27598.95,
+        "fitted_revenue": 27533.52,
+        "orders": 68,
+        "new_customers": 61,
+        "repeated_customers": 7
+      },
+      {
+        "year_month": "2025-09",
+        "actual_revenue": 30007.89,
+        "fitted_revenue": 28380.17,
+        "orders": 54,
+        "new_customers": 42,
+        "repeated_customers": 12
+      },
+      {
+        "year_month": "2025-10",
+        "actual_revenue": 40998.53,
+        "fitted_revenue": 40630.04,
+        "orders": 90,
+        "new_customers": 57,
+        "repeated_customers": 33
+      },
+      {
+        "year_month": "2025-11",
+        "actual_revenue": 43076.56,
+        "fitted_revenue": 43377.37,
+        "orders": 94,
+        "new_customers": 52,
+        "repeated_customers": 42
+      },
+      {
+        "year_month": "2025-12",
+        "actual_revenue": 60038.91,
+        "fitted_revenue": 55202.46,
+        "orders": 126,
+        "new_customers": 50,
+        "repeated_customers": 76
+      },
+      {
+        "year_month": "2026-01",
+        "actual_revenue": 42112.94,
+        "fitted_revenue": 45959.01,
+        "orders": 103,
+        "new_customers": 30,
+        "repeated_customers": 73
+      },
+      {
+        "year_month": "2026-02",
+        "actual_revenue": 51602.77,
+        "fitted_revenue": 55106.49,
+        "orders": 120,
+        "new_customers": 33,
+        "repeated_customers": 87
+      },
+      {
+        "year_month": "2026-03",
+        "actual_revenue": 51094.57,
+        "fitted_revenue": 48643.07,
+        "orders": 122,
+        "new_customers": 21,
+        "repeated_customers": 101
+      },
+      {
+        "year_month": "2026-04",
+        "actual_revenue": 58565.56,
+        "fitted_revenue": 55832.33,
+        "orders": 122,
+        "new_customers": 20,
+        "repeated_customers": 102
+      },
+      {
+        "year_month": "2026-05",
+        "actual_revenue": 51705.08,
+        "fitted_revenue": 53544.79,
+        "orders": 117,
+        "new_customers": 12,
+        "repeated_customers": 105
+      },
+      {
+        "year_month": "2026-06",
+        "actual_revenue": 67255.29,
+        "fitted_revenue": 66089.1,
+        "orders": 138,
+        "new_customers": 16,
+        "repeated_customers": 122
+      },
+      {
+        "year_month": "2026-07",
+        "actual_revenue": 59474.34,
+        "fitted_revenue": 62055.67,
+        "orders": 142,
+        "new_customers": 14,
+        "repeated_customers": 128
+      },
+      {
+        "year_month": "2026-08",
+        "actual_revenue": 89043.66,
+        "fitted_revenue": 86473.21,
+        "orders": 184,
+        "new_customers": 9,
+        "repeated_customers": 175
+      },
+      {
+        "year_month": "2026-09",
+        "actual_revenue": 94271.54,
+        "fitted_revenue": 90892.36,
+        "orders": 219,
+        "new_customers": 13,
+        "repeated_customers": 206
+      },
+      {
+        "year_month": "2026-10",
+        "actual_revenue": 120390.75,
+        "fitted_revenue": 116118.12,
+        "orders": 278,
+        "new_customers": 5,
+        "repeated_customers": 273
+      },
+      {
+        "year_month": "2026-11",
+        "actual_revenue": 113034.19,
+        "fitted_revenue": 114013.64,
+        "orders": 275,
+        "new_customers": 0,
+        "repeated_customers": 275
+      }
+    ],
+    "forecast": [
+      {
+        "year_month": "2026-12",
+        "predicted_revenue": 115504.34,
+        "lower_bound": 111485.78,
+        "upper_bound": 119522.91,
+        "projected_orders": 262
+      },
+      {
+        "year_month": "2027-01",
+        "predicted_revenue": 120308.51,
+        "lower_bound": 115859.38,
+        "upper_bound": 124757.63,
+        "projected_orders": 272
+      },
+      {
+        "year_month": "2027-02",
+        "predicted_revenue": 117772.89,
+        "lower_bound": 112893.21,
+        "upper_bound": 122652.57,
+        "projected_orders": 267
+      },
+      {
+        "year_month": "2027-03",
+        "predicted_revenue": 118199.19,
+        "lower_bound": 112888.95,
+        "upper_bound": 123509.43,
+        "projected_orders": 268
+      },
+      {
+        "year_month": "2027-04",
+        "predicted_revenue": 118557.23,
+        "lower_bound": 112816.43,
+        "upper_bound": 124298.04,
+        "projected_orders": 269
+      },
+      {
+        "year_month": "2027-05",
+        "predicted_revenue": 118557.94,
+        "lower_bound": 112386.58,
+        "upper_bound": 124729.31,
+        "projected_orders": 269
+      }
+    ],
+    "projected_growth_pct": 8.2,
+    "models": [
+      {
+        "name": "Ridge Regression (Trend + Fourier Seasonality)",
+        "mae": 4173.06,
+        "rmse": 4702.17,
+        "r2": 0.817
+      },
+      {
+        "name": "Random Forest Regressor (Lag + Rolling Features)",
+        "mae": 30755.43,
+        "rmse": 32848.34,
+        "r2": -7.923
+      }
+    ],
+    "active_ensemble": "62% Ridge Trend-Seasonal + 38% Random Forest Regressor"
+  },
+  "sample_recommendation": {
+    "mode": "product",
+    "anchor_product": {
+      "product_id": "P101",
+      "product_name": "iPhone 15 Pro Max",
+      "category": "Smartphones & Electronics",
+      "avg_price": 964.3,
+      "avg_rating": 4.28
+    },
+    "recommendations": [
+      {
+        "product_id": "P102",
+        "product_name": "iPhone 14 Pro Max",
+        "category": "Smartphones & Electronics",
+        "avg_price": 697.04,
+        "avg_rating": 4.35,
+        "units_sold": 122,
+        "hybrid_score": 49.6,
+        "content_score": 74.3,
+        "collab_score": 29.4,
+        "reason": "Co-purchased by similar shoppers & matching category DNA"
+      },
+      {
+        "product_id": "P103",
+        "product_name": "iPhone 13",
+        "category": "Smartphones & Electronics",
+        "avg_price": 789.99,
+        "avg_rating": 4.34,
+        "units_sold": 122,
+        "hybrid_score": 30.6,
+        "content_score": 36.6,
+        "collab_score": 25.7,
+        "reason": "Co-purchased by similar shoppers & matching category DNA"
+      },
+      {
+        "product_id": "P104",
+        "product_name": "Samsung Galaxy S24 Ultra",
+        "category": "Smartphones & Electronics",
+        "avg_price": 920.61,
+        "avg_rating": 4.31,
+        "units_sold": 122,
+        "hybrid_score": 23.8,
+        "content_score": 24.9,
+        "collab_score": 22.9,
+        "reason": "Strong semantic & attribute match"
+      },
+      {
+        "product_id": "P105",
+        "product_name": "MacBook Air M3",
+        "category": "Smartphones & Electronics",
+        "avg_price": 1148.58,
+        "avg_rating": 4.29,
+        "units_sold": 133,
+        "hybrid_score": 17.0,
+        "content_score": 12.6,
+        "collab_score": 20.6,
+        "reason": "Strong semantic & attribute match"
+      }
+    ]
+  }
+}

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShoplyAI — AI-Powered E-Commerce Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#E8F8F0"/>
+            <path d="M7 8.5H9.2L11.2 17.5H20.2L22 11.2H10.1" stroke="#0EA861" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12.2" cy="20.5" r="1.4" fill="#0EA861"/>
+            <circle cx="19.2" cy="20.5" r="1.4" fill="#0EA861"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ShoplyAI</span>
+          <span class="brand-sub">Illuminate Your Shopping</span>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Main Navigation">
+        <button class="nav-item active" data-page="overview">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          <span class="nav-label">Overview</span>
+        </button>
+        <button class="nav-item" data-page="sales">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span>
+          <span class="nav-label">Sales Analytics</span>
+        </button>
+        <button class="nav-item" data-page="customers">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span class="nav-label">Customer Analysis</span>
+        </button>
+        <button class="nav-item" data-page="products">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+          <span class="nav-label">Product Analysis</span>
+        </button>
+        <button class="nav-item" data-page="recommendations">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+          <span class="nav-label">AI Recommendations</span>
+        </button>
+        <button class="nav-item" data-page="churn">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+          <span class="nav-label">Churn Prediction</span>
+        </button>
+        <button class="nav-item" data-page="basket">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span>
+          <span class="nav-label">Basket Analysis</span>
+        </button>
+        <button class="nav-item" data-page="forecast">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+          <span class="nav-label">Sales Forecasting</span>
+        </button>
+        <button class="nav-item" data-page="inventory">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+          <span class="nav-label">Inventory Intelligence</span>
+        </button>
+        <button class="nav-item" data-page="insights">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></span>
+          <span class="nav-label">Business Insights</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" id="helpBtn">
+          <span class="nav-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+          <span class="nav-label">Help Center</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" id="sidebarToggle" title="Toggle Sidebar" aria-label="Toggle Sidebar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <h1 class="page-title" id="pageTitle">Overview</h1>
+        </div>
+
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="globalSearch" placeholder="Search products, orders, or customers..." />
+        </div>
+
+        <div class="topbar-right">
+          <button class="btn-primary btn-sm" id="openNewOrderBtn">+ New Order</button>
+          <div class="dropdown-wrap">
+            <button class="circle-btn" id="notifBtn" title="Smart Alerts">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span class="dot-badge"></span>
+            </button>
+            <div class="popover hidden" id="notifPopover">
+              <div class="popover-title">Smart Alerts</div>
+              <div class="popover-item"><strong>Inventory:</strong> Critical stock alerts require restock review.</div>
+              <div class="popover-item"><strong>Churn Watch:</strong> High-value buyers flagged for win-back.</div>
+              <div class="popover-item"><strong>Forecast:</strong> Positive revenue growth projected next 6 months.</div>
+            </div>
+          </div>
+
+          <div class="user-pill">
+            <div class="avatar">JC</div>
+            <div class="user-info">
+              <span class="user-name">Jane Cooper</span>
+              <span class="user-role">Store Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- 1. OVERVIEW (Revenue, orders, customers — Screenshot hero layout) -->
+        <section class="page active" id="page-overview">
+          <div class="analytics-grid">
+            <div class="analytics-main">
+              <div class="top-row">
+                <div class="kpi-grid">
+                  <div class="card kpi-card">
+                    <div class="kpi-head">
+                      <span class="kpi-label">Net Revenue</span>
+                      <span class="kpi-icon green"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+                    </div>
+                    <div class="kpi-value" id="kpiRevenue">$0</div>
+                    <div class="kpi-foot"><span class="delta positive" id="kpiRevenueDelta">+0%</span><span class="muted">vs Prior Period</span></div>
+                  </div>
+
+                  <div class="card kpi-card">
+                    <div class="kpi-head">
+                      <span class="kpi-label">Add to Cart Value</span>
+                      <span class="kpi-icon green"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span>
+                    </div>
+                    <div class="kpi-value" id="kpiCart">$0</div>
+                    <div class="kpi-foot"><span class="delta positive" id="kpiCartDelta">+0%</span><span class="muted">vs Prior Period</span></div>
+                  </div>
+
+                  <div class="card kpi-card">
+                    <div class="kpi-head">
+                      <span class="kpi-label">Units Sold</span>
+                      <span class="kpi-icon coral"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg></span>
+                    </div>
+                    <div class="kpi-value" id="kpiSold">0</div>
+                    <div class="kpi-foot"><span class="delta" id="kpiSoldDelta">+0%</span><span class="muted">vs Prior Period</span></div>
+                  </div>
+
+                  <div class="card kpi-card">
+                    <div class="kpi-head">
+                      <span class="kpi-label">Completed Orders</span>
+                      <span class="kpi-icon green"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+                    </div>
+                    <div class="kpi-value" id="kpiPurchase">0</div>
+                    <div class="kpi-foot"><span class="delta positive" id="kpiPurchaseDelta">+0%</span><span class="muted">vs Prior Period</span></div>
+                  </div>
+                </div>
+
+                <div class="card countries-card">
+                  <div class="card-head">
+                    <div>
+                      <h2 class="card-title">Top Countries</h2>
+                      <p class="card-sub" id="totalSalesSub">0 Sales</p>
+                    </div>
+                  </div>
+                  <div class="countries-list" id="topCountriesList"></div>
+                </div>
+              </div>
+
+              <div class="card chart-card">
+                <div class="card-head">
+                  <div class="chart-title-group">
+                    <h2 class="card-title">Customers Stats</h2>
+                    <div class="legend-inline">
+                      <span><i class="dot green"></i> New customers</span>
+                      <span><i class="dot purple"></i> Repeated customers</span>
+                    </div>
+                  </div>
+                  <select class="pill-select" id="overviewPeriodSelect">
+                    <option value="yearly" selected>Yearly</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="weekly">Weekly</option>
+                  </select>
+                </div>
+                <div class="chart-wrap tall"><canvas id="customersStatsChart"></canvas></div>
+              </div>
+
+              <div class="card table-card">
+                <div class="card-head">
+                  <h2 class="card-title">Recent Orders</h2>
+                  <button class="link-btn" onclick="navigateTo('sales')">View Sales Trends →</button>
+                </div>
+                <div class="table-responsive">
+                  <table class="data-table">
+                    <thead><tr><th>Product</th><th>Order #</th><th>Product Name</th><th>Date</th><th>Qty</th><th>Price</th></tr></thead>
+                    <tbody id="recentOrdersBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="analytics-side">
+              <div class="card buyer-card">
+                <div class="card-head">
+                  <h2 class="card-title">Buyer Stats</h2>
+                  <select class="pill-select" id="buyerPeriodSelect">
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="yearly" selected>Yearly</option>
+                  </select>
+                </div>
+                <div class="donut-wrap">
+                  <canvas id="buyerDonutChart"></canvas>
+                  <div class="donut-center">
+                    <span class="donut-pct" id="donutCenterPct">38%</span>
+                    <span class="donut-lbl" id="donutCenterLabel">Female</span>
+                  </div>
+                </div>
+                <div class="buyer-legend" id="buyerLegend"></div>
+              </div>
+
+              <div class="card stats-bars-card">
+                <h2 class="card-title">Customers Statistics</h2>
+                <div class="stat-bars-list" id="customerStatsBars"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. SALES ANALYTICS (Sales trends and revenue) -->
+        <section class="page" id="page-sales">
+          <div class="section-header">
+            <div>
+              <h2>Sales Trends &amp; Revenue Performance</h2>
+              <p class="muted">Monthly revenue trajectory, payment preferences, and promotional conversion lift</p>
+            </div>
+          </div>
+
+          <div class="summary-strip" id="salesKpiStrip"></div>
+
+          <div class="card" style="margin-bottom: 20px;">
+            <div class="card-head">
+              <h2 class="card-title">Monthly Revenue &amp; Order Volume Trend</h2>
+            </div>
+            <div class="chart-wrap tall"><canvas id="salesRevenueChart"></canvas></div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Revenue by Payment Method</h2></div>
+              <div class="chart-wrap medium"><canvas id="paymentMethodChart"></canvas></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Discount Tier vs Conversion Rate</h2></div>
+              <div class="chart-wrap medium"><canvas id="discountImpactChart"></canvas></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. CUSTOMER ANALYSIS (RFM and K-Means) -->
+        <section class="page" id="page-customers">
+          <div class="section-header">
+            <div>
+              <h2>Customer Analysis (RFM &amp; K-Means Segmentation)</h2>
+              <p class="muted">Grouping shoppers by Recency, Frequency, and Monetary spend</p>
+            </div>
+            <div class="control-inline">
+              <label for="clusterSelect" class="muted">Number of Segments:</label>
+              <select class="pill-select" id="clusterSelect">
+                <option value="3">3 Segments</option>
+                <option value="4" selected>4 Segments</option>
+                <option value="5">5 Segments</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="segment-grid-4" id="segmentCardsList"></div>
+
+          <div class="two-col-grid" style="margin-top: 20px;">
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2 class="card-title">Customer Value Distribution</h2>
+                  <p class="card-sub">Days since last order vs total customer spend</p>
+                </div>
+              </div>
+              <div class="chart-wrap medium"><canvas id="kmeansScatterChart"></canvas></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Segment Benchmarks</h2></div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead><tr><th>Segment</th><th>Customers</th><th>Avg Recency</th><th>Avg Orders</th><th>Avg Spend</th></tr></thead>
+                  <tbody id="segmentTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. PRODUCT ANALYSIS (Popular products) -->
+        <section class="page" id="page-products">
+          <div class="section-header">
+            <div>
+              <h2>Product Analysis &amp; Popular Categories</h2>
+              <p class="muted">Top-selling products, category revenue share, and cart conversion rates</p>
+            </div>
+          </div>
+
+          <div class="two-col-grid" style="margin-bottom: 20px;">
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Revenue by Product Category</h2></div>
+              <div class="chart-wrap medium"><canvas id="categoryBarChart"></canvas></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Top 6 Best-Selling Products</h2></div>
+              <div class="chart-wrap medium"><canvas id="topProductsChart"></canvas></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h2 class="card-title">Product Performance Leaderboard</h2></div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Product</th><th>Category</th><th>Price</th><th>Units Sold</th><th>Revenue</th><th>Conversion</th><th>Rating</th><th>Action</th></tr>
+                </thead>
+                <tbody id="productsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. AI RECOMMENDATIONS (Personalized product suggestions) -->
+        <section class="page" id="page-recommendations">
+          <div class="section-header">
+            <div>
+              <h2>AI Product Recommendations</h2>
+              <p class="muted">Personalized suggestions powered by product attributes and shopper purchase history</p>
+            </div>
+            <div class="segmented-tabs">
+              <button class="seg-btn active" data-rec-mode="product">Similar to Product</button>
+              <button class="seg-btn" data-rec-mode="customer">Personalized for Customer</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="rec-controls">
+              <select id="recTargetSelect" class="input-field"></select>
+              <button class="btn-primary" id="runRecBtn">Get Recommendations</button>
+            </div>
+            <div class="rec-context" id="recContextBanner"></div>
+            <div class="rec-grid" id="recResultsList"></div>
+          </div>
+        </section>
+
+        <!-- 6. CHURN PREDICTION (Customer churn risk) -->
+        <section class="page" id="page-churn">
+          <div class="section-header">
+            <div>
+              <h2>Customer Churn Prediction</h2>
+              <p class="muted">Early-warning retention scoring based on inactivity, abandoned carts, and returns</p>
+            </div>
+          </div>
+
+          <div class="summary-strip" id="churnKpiStrip"></div>
+
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Customer Churn Risk Breakdown</h2></div>
+              <div class="chart-wrap medium"><canvas id="churnRiskChart"></canvas></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Priority Retention Watchlist</h2></div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead><tr><th>Customer</th><th>Segment</th><th>Risk</th><th>Primary Signal</th><th>Recommended Action</th><th></th></tr></thead>
+                  <tbody id="churnWatchlistBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. BASKET ANALYSIS (Products frequently purchased together) -->
+        <section class="page" id="page-basket">
+          <div class="section-header">
+            <div>
+              <h2>Market Basket Analysis</h2>
+              <p class="muted">Products frequently purchased together and high-converting bundle opportunities</p>
+            </div>
+          </div>
+
+          <div class="summary-strip" id="basketKpiStrip"></div>
+
+          <div class="card">
+            <div class="card-head"><h2 class="card-title">Top Frequently Bought Together Pairs</h2></div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead><tr><th>Primary Product</th><th>Frequently Bought With</th><th>Co-Purchases</th><th>Confidence</th><th>Affinity Lift</th><th>Bundle Price</th></tr></thead>
+                <tbody id="basketTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. SALES FORECASTING (Future sales prediction) -->
+        <section class="page" id="page-forecast">
+          <div class="section-header">
+            <div>
+              <h2>Future Sales Forecasting</h2>
+              <p class="muted">Projected monthly revenue and order demand using historical seasonal trends</p>
+            </div>
+            <select class="pill-select" id="horizonSelect">
+              <option value="3">Next 3 Months</option>
+              <option value="6" selected>Next 6 Months</option>
+              <option value="9">Next 9 Months</option>
+            </select>
+          </div>
+
+          <div class="summary-strip" id="forecastKpiStrip"></div>
+
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Historical &amp; Predicted Revenue</h2></div>
+              <div class="chart-wrap medium"><canvas id="salesForecastChart"></canvas></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h2 class="card-title">Monthly Forecast Schedule</h2></div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead><tr><th>Month</th><th>Expected Revenue</th><th>Low Estimate</th><th>High Estimate</th><th>Est. Orders</th></tr></thead>
+                  <tbody id="forecastTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. INVENTORY INTELLIGENCE (Stock demand alerts) -->
+        <section class="page" id="page-inventory">
+          <div class="section-header">
+            <div>
+              <h2>Inventory Intelligence &amp; Stock Alerts</h2>
+              <p class="muted">Real-time stock coverage compared against predicted 30-day product demand</p>
+            </div>
+          </div>
+
+          <div class="summary-strip" id="inventoryKpiStrip"></div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2 class="card-title">Stock Health &amp; Demand Forecast</h2>
+              <select class="pill-select" id="inventoryStatusFilter">
+                <option value="All">All Stock Levels</option>
+                <option value="Critical">Critical Only</option>
+                <option value="Low Stock">Low Stock</option>
+                <option value="Optimal">Optimal</option>
+                <option value="Overstock">Overstock</option>
+              </select>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead><tr><th>Product</th><th>Category</th><th>In Stock</th><th>30-Day Sales</th><th>Predicted Demand</th><th>Days Left</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody id="inventoryTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10. BUSINESS INSIGHTS (AI-generated business suggestions) -->
+        <section class="page" id="page-insights">
+          <div class="section-header">
+            <div>
+              <h2>AI-Generated Business Insights &amp; Strategy</h2>
+              <p class="muted">Executive recommendations synthesized from revenue, churn, basket, and inventory intelligence</p>
+            </div>
+            <button class="btn-outline" id="refreshInsightsBtn">Refresh Insights</button>
+          </div>
+
+          <div class="insights-grid" id="businessInsightsGrid"></div>
+
+          <div class="section-header" style="margin-top: 26px;">
+            <div>
+              <h2>Industry AI E-Commerce Trends</h2>
+              <p class="muted">Key market benchmarks guiding modern digital retail strategy</p>
+            </div>
+          </div>
+          <div class="trends-grid" id="aiTrendsGrid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- New Order Modal -->
+  <div class="modal-backdrop hidden" id="orderModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>Create New Order</h3>
+        <button class="icon-btn" id="closeOrderModal">&times;</button>
+      </div>
+      <form id="newOrderForm">
+        <div class="form-group">
+          <label>Customer Name</label>
+          <input type="text" name="customer_name" class="input-field" required placeholder="e.g., Alex Morgan" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Country</label>
+            <select name="country" class="input-field">
+              <option>India</option>
+              <option>Switzerland</option>
+              <option>United States</option>
+              <option>Australia</option>
+              <option>United Kingdom</option>
+              <option>Germany</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Gender</label>
+            <select name="gender" class="input-field">
+              <option>Female</option>
+              <option>Male</option>
+              <option>Others</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Product</label>
+          <select name="product_id" id="modalProductSelect" class="input-field"></select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Quantity</label>
+            <input type="number" name="quantity" class="input-field" min="1" max="10" value="1" />
+          </div>
+          <div class="form-group">
+            <label>Discount (%)</label>
+            <input type="number" name="discount_pct" class="input-field" min="0" max="40" value="0" />
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="cancelOrderModal">Cancel</button>
+          <button type="submit" class="btn-primary">Place Order</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Help Center Modal -->
+  <div class="modal-backdrop hidden" id="helpModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>ShoplyAI Navigation Guide</h3>
+        <button class="icon-btn" id="closeHelpModal">&times;</button>
+      </div>
+      <div class="help-body">
+        <p><strong>Overview &amp; Sales Analytics:</strong> Track net revenue, completed orders, country volume, buyer demographics, and monthly sales trends.</p>
+        <p><strong>Customer, Churn &amp; Basket:</strong> Inspect RFM segments, proactively retain high-risk buyers, and discover high-lift product bundles.</p>
+        <p><strong>AI Recommendations, Forecasting &amp; Inventory:</strong> Get personalized product suggestions, predict future revenue, and manage low-stock restock alerts.</p>
+        <p><strong>Business Insights:</strong> Review prioritized AI strategy recommendations tailored to your live store data.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
